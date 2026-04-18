@@ -55,7 +55,7 @@ Jupyter Notebook → Run 01 → 02 → 03
 
 ### 3. Launch Dashboard
 ```bash
-streamlit run dashboard/app.py
+streamlit run app.py
 ```
 
 ---
@@ -136,10 +136,9 @@ from xgboost import XGBClassifier
 
 | Model | Accuracy | F1 Score |
 |---|---|---|
-| Logistic Regression | ~0.87 | ~0.86 |
-| Linear SVM | ~0.89 | ~0.88 |
-| Random Forest | ~0.85 | ~0.84 |
-
+| Logistic Regression | 1.0 | 1.0 |
+| Linear SVM | 1.0 | 1.0 |
+| Random Forest | 1.0 | 1.0 |
 > Results vary with dataset size and class balance.
 
 ---
